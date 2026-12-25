@@ -84,7 +84,7 @@ h2 { font-size: 2.4rem; margin-bottom: 12px; }
 
 .footer { text-align: center; padding: 20px; font-size: 0.85rem; }
 
-/* Phones */
+
 @media (max-width: 700px) {
     .hero { padding-right: 6%; }
     .hero::after {
@@ -98,6 +98,7 @@ h2 { font-size: 2.4rem; margin-bottom: 12px; }
     }
 }
 
+//Menu
 
 @import url("https://fonts.googleapis.com/css2?family=Figtree:wght@400;500&family=Newsreader:ital,wght@0,400;1,400&display=swap");
 
@@ -122,7 +123,6 @@ h1, h2, h3 {
 a { color: inherit; text-decoration: none; }
 a:hover { opacity: 0.75; }
 
-/* --- Navbar (Matches Homepage) --- */
 .navbar, .nav-links { 
     display: flex; 
     flex-wrap: wrap; 
@@ -141,14 +141,13 @@ a:hover { opacity: 0.75; }
     padding: 6px 14px; 
 }
 
-/* --- Menu Section Header Banner (Like the picture) --- */
 .drinks-menu, .mocktails-section {
     padding: 0 0 64px 0;
     border-bottom: 1px solid #5c4a4a;
 }
 
 .drinks-menu h2, .mocktails-section h2 {
-    background: #3d0910; /* Deep burgundy banner */
+    background: #3d0910; 
     text-align: center;
     font-size: clamp(2rem, 4vw, 3rem);
     text-transform: uppercase;
@@ -167,7 +166,6 @@ a:hover { opacity: 0.75; }
     margin-bottom: 48px;
 }
 
-/* --- 4-Column Drink Card Grid --- */
 .drink-cards {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
@@ -189,7 +187,6 @@ a:hover { opacity: 0.75; }
     transform: translateY(-4px);
 }
 
-/* Optional Drink Photo Styling */
 .drink-card img {
     width: 100%;
     height: 210px;
@@ -213,7 +210,6 @@ a:hover { opacity: 0.75; }
     margin-bottom: 24px;
 }
 
-/* Pins the price to the bottom even if descriptions are different lengths */
 .drink-card .price {
     margin-top: auto;
     font-family: "Newsreader", Georgia, serif;
@@ -222,17 +218,15 @@ a:hover { opacity: 0.75; }
     color: #f2e8e1;
 }
 
-/* --- Footer --- */
 .footer { 
     text-align: center; 
     padding: 24px; 
     font-size: 0.85rem; 
 }
 
-/* --- Responsive Breakpoints --- */
 @media (max-width: 1024px) {
     .drink-cards {
-        grid-template-columns: repeat(2, 1fr); /* 2 cards per row on tablets */
+        grid-template-columns: repeat(2, 1fr); 
     }
     .drinks-menu > p, .mocktails-section > p {
         padding: 0 8% 32px;
@@ -241,6 +235,366 @@ a:hover { opacity: 0.75; }
 
 @media (max-width: 600px) {
     .drink-cards {
-        grid-template-columns: 1fr; /* 1 card per row on phones */
+        grid-template-columns: 1fr; 
+    }
+}
+
+//Contact
+
+
+body {
+    margin: 0;
+    background: #0e0708;
+    color: #f2e8e1;
+    font-family: "Figtree", Arial, sans-serif;
+    min-height: 100vh;
+}
+
+/* Navigation */
+
+.nav-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-sizing: border-box;
+    min-height: 120px;
+    padding: 20px 6%;
+    background: #0e0708;
+    border-bottom: 1px solid #5c4a4a;
+}
+
+.nav-bar h1 {
+    margin: 0;
+    font-family: "Newsreader", Georgia, serif;
+    font-size: 3rem;
+    font-weight: 400;
+    text-transform: uppercase;
+    color: #f2e8e1;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.nav-links a {
+    color: #f2e8e1;
+    text-decoration: none;
+    white-space: nowrap;
+    transition: color 0.25s ease;
+}
+
+.nav-links a:last-child {
+    border: 1px solid #f2e8e1;
+    padding: 10px 20px;
+}
+
+.nav-links a:hover {
+    color: #e5c58b;
+}
+
+/* Booking Hero */
+
+.booking-media {
+    min-height: 540px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 100px 6% 160px;
+    box-sizing: border-box;
+    background:
+        linear-gradient(
+            to bottom,
+            rgba(14, 7, 8, 0.55),
+            rgba(14, 7, 8, 0.85)
+        ),
+        url("../images/drink3.jpg") center / cover no-repeat,
+        #3d0910;
+    border-bottom: 1px solid #5c4a4a;
+}
+
+.booking-media h2 {
+    font-family: "Newsreader", Georgia, serif;
+    font-size: clamp(2.8rem, 5vw, 4.2rem);
+    font-weight: 400;
+    margin-bottom: 10px;
+    color: #f2e8e1;
+}
+
+.booking-media p {
+    color: #d6c5bc;
+    font-size: 0.95rem;
+    max-width: 520px;
+}
+
+/* Booking Panel */
+
+.booking-panel {
+    padding: 0 6% 72px;
+    background: #0e0708;
+}
+
+.booking-form {
+    max-width: 1120px;
+    margin: -135px auto 72px;
+    padding: 28px;
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr)) auto;
+    gap: 14px;
+    align-items: end;
+    position: relative;
+    z-index: 5;
+    background: #1c0b0e;
+    border: 1px solid #5c4a4a;
+    box-sizing: border-box;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+}
+
+.form-group label {
+    font-size: 0.72rem;
+    text-transform: uppercase;
+    letter-spacing: 1.2px;
+    color: #d6c5bc;
+    margin-bottom: 6px;
+}
+
+.booking-form input[type="text"],
+.booking-form input[type="tel"],
+.booking-form input[type="date"],
+.booking-form input[type="time"],
+.booking-form select {
+    width: 100%;
+    min-width: 0;
+    height: 46px;
+    box-sizing: border-box;
+    background: #0e0708;
+    border: 1px solid #5c4a4a;
+    border-radius: 0;
+    color: #f2e8e1;
+    font-family: "Figtree", Arial, sans-serif;
+    font-size: 0.88rem;
+    padding: 0 12px;
+    outline: none;
+    color-scheme: dark;
+    transition: border-color 0.25s ease;
+}
+
+.booking-form select option {
+    background: #14090b;
+    color: #f2e8e1;
+}
+
+.booking-form input:focus,
+.booking-form select:focus {
+    border-color: #e5c58b;
+}
+
+.booking-submit {
+    height: 46px;
+    padding: 0 28px;
+    background: #5e0a14;
+    border: 1px solid #8c1c28;
+    color: #f2e8e1;
+    font-family: "Newsreader", Georgia, serif;
+    font-size: 1rem;
+    white-space: nowrap;
+    cursor: pointer;
+    transition: background-color 0.25s ease;
+}
+
+.booking-submit:hover {
+    background: #780d1a;
+}
+
+.policy-check {
+    grid-column: 1 / -1;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 0.75rem;
+    color: #b8a69e;
+    margin-top: 2px;
+}
+
+.policy-check input[type="checkbox"] {
+    accent-color: #5e0a14;
+}
+
+.policy-check a {
+    text-decoration: underline;
+    color: #e5c58b;
+}
+
+/* Contact Information */
+
+.contact-info {
+    max-width: 1120px;
+    margin: 0 auto;
+    padding-top: 56px;
+    border-top: 1px solid #5c4a4a;
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    column-gap: 48px;
+    align-items: start;
+}
+
+.contact-info h2 {
+    grid-column: 1;
+    font-family: "Newsreader", Georgia, serif;
+    font-size: 2rem;
+    font-weight: 400;
+    color: #f2e8e1;
+    margin-bottom: 10px;
+}
+
+.contact-info > p {
+    grid-column: 1;
+    color: #b8a69e;
+    font-size: 0.92rem;
+    margin-bottom: 24px;
+}
+
+.contact-details {
+    grid-column: 1;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    font-size: 0.92rem;
+}
+
+.contact-details li {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.contact-details li span:first-child {
+    font-size: 0.72rem;
+    text-transform: uppercase;
+    letter-spacing: 1.2px;
+    color: #a8896c;
+}
+
+.contact-details a {
+    color: #d6c5bc;
+}
+
+.contact-details a:hover {
+    color: #e5c58b;
+}
+
+.map-container {
+    grid-column: 2;
+    grid-row: 1 / 4;
+    border: 1px solid #5c4a4a;
+    background: #14090b;
+    overflow: hidden;
+}
+
+.map-container iframe {
+    display: block;
+    width: 100%;
+    height: 270px;
+    border: 0;
+    filter: invert(90%) hue-rotate(180deg) contrast(92%);
+}
+
+/* Footer */
+
+.footer {
+    background: #0e0708;
+    border-top: 1px solid #5c4a4a;
+    text-align: center;
+    padding: 24px;
+    font-size: 0.85rem;
+    color: #b8a69e;
+}
+
+@media (max-width: 1024px) {
+    .booking-form {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        margin-top: -100px;
+    }
+
+    .booking-submit {
+        width: 100%;
+    }
+}
+
+@media (max-width: 700px) {
+    .nav-bar {
+        flex-direction: column;
+        gap: 16px;
+        padding: 22px 5%;
+    }
+
+    .nav-bar h1 {
+        font-size: 1.8rem;
+    }
+
+    .nav-links {
+        gap: 16px;
+    }
+
+    .booking-media {
+        min-height: 460px;
+        padding: 100px 6% 130px;
+    }
+
+    .booking-panel {
+        padding: 0 5% 50px;
+    }
+
+    .booking-form {
+        grid-template-columns: 1fr;
+        margin-top: -75px;
+        padding: 22px;
+    }
+
+    .contact-info {
+        grid-template-columns: 1fr;
+        row-gap: 24px;
+    }
+
+    .contact-info h2,
+    .contact-info > p,
+    .contact-details,
+    .map-container {
+        grid-column: 1;
+        grid-row: auto;
+    }
+
+    .map-container iframe {
+        height: 240px;
+    }
+}
+
+@media (max-width: 450px) {
+    .nav-bar h1 {
+        font-size: 1.4rem;
+    }
+
+    .nav-links {
+        gap: 12px;
+        font-size: 0.78rem;
+    }
+
+    .nav-links a:last-child {
+        padding: 6px 10px;
+    }
+
+    .booking-media h2 {
+        font-size: 2.7rem;
     }
 }
