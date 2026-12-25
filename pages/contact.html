@@ -3,61 +3,114 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contact</title>
+    <title>Contact Us | Mamesha Corner</title>
+    <link rel="stylesheet" href="../home.css">
+    
 </head>
 <body>
-    <header>
-        <h1>Contact Us</h1>
+    <header class="nav-bar">
+        <h1>Book Us</h1>
 
-        <nav> 
+        <nav class="nav-links"> 
             <a href="../index.html">Home</a>
             <a href="menu.html">Menu</a>
             <a href="contact.html">Contact us</a>
         </nav>
     </header>
 
-    <main>
-        <section>
-            <h2>Get in Touch with us!</h2>
-            <p>We would love to hear from you.Please fill out this form:</p>
+    <main class="booking-page">
+        <section class="booking-media">
+            <h2>Reservation</h2>
         </section>
 
-        <section>
-            <h2>Send us Message</h2>
-            
-            <form action="#" method = "post">
+        <section class="booking-panel">
+                       
+            <form class="booking-form" action="#" method="post">
+                <div class="form-group"> 
 
             <label for="name">Name</label>
             <input type="text" id="name" name="name" required>
+            </div>
             <br><br>
 
-            <label for="email">Email</label>
-            <input type="email" id="email" name="email" required>
-
+            <div class="form-group">
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" name="phone" required>
+                </div>
             <br><br>
 
-            <label for="message">Message</label>
-            <textarea name="message" id="message"  rows="3"  cols="30" required></textarea>
-            <br><br>
+            <div class="form-group">
+                <label for="guests">Guests</label>
+                <select name="guests" id="guests" required>
 
-            <input type="submit" value="Send Message">
-            </form>
-
-            <p>
-                You can also email or call us directly at <br><br>
+                    <option value="1">1</option>
+                    <option value="2">2</option>
+                    <option value="3">3</option>
+                    <option value="4">4</option>
+                    <option value="5">5</option>
+                    <option value="6">6</option>
+                    <option value="7">7</option>
+                    <option value="8">8+</option>
                 
-                Email: <a href="mailto:mamesharestaurant@gmail.com">mamesharestaurant@gmail.com</a>
-
+                </select>
+            </div>
                 <br>
+            <div class="form-group">
+            <label for="date">Date</label>
+            <input type="date" id="date" name="date" required>
+            <br><br>
+        </div>
 
-                Telephone: <a href="tel:+251911039744">+251 911039744</a>
-            </p>
+         <div class="form-group">
+            <label for="time">Time</label>
+            <input type="time" id="time" name="time" required>
+            
+        </div>
+
+        <br><br>
+        <button type="submit" class="booking-submit">Book a Table</button>
+
+            <label class="policy-check">
+                <br><br>
+            <input type="checkbox" name="policy" required>
+            <span>By clicking "Book a Table", you agree to our <a href="privacy.html">Privacy Policy</a>.</span>
+            </label>
+
+            </form>
+             <section class="contact-info" aria-labelledby="get-in-touch-heading">
+                <h2 id="get-in-touch-heading">Get in Touch with Us</h2>
+                <p>Prefer to reach out directly? Call, email, or visit Mamesha Corner.</p>
+
+                <ul class="contact-details">
+                    <li>
+                        <span>Email</span>
+                        <a href="mailto:mameshacorner@gmail.com">mameshacorner@gmail.com</a>
+                    </li>
+                    <li>
+                        <span>Telephone</span>
+                        <a href="tel:+251911039744">+251 911039744</a>
+                    </li>
+                    <li>
+                        <span>Location</span>
+                        <span>4kilo, Addis Ababa, Ethiopia</span>
+                    </li>
+                </ul>
+                <div class="map-container">
+    <iframe
+        title="Mamesha Corner Location Map"
+        src="https://www.google.com/maps?q=4+Kilo,+Addis+Ababa,+Ethiopia&output=embed"
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"
+        allowfullscreen>
+    </iframe>
+</div>
+            </section>
         </section>
-
     </main>
 
-    <footer>
-        <p>&copy; 2026 Mamesha Restaurant.  All rights reserved.</p>
+    <footer class="footer">
+        <p>&copy; 2026 Mamesha Restaurant. All rights reserved.</p>
     </footer>
 </body>
 </html>
+     
